@@ -1,4 +1,4 @@
-# Ficheiro principal main.py que controla a execução da aplicação em consola através de menus[span_39](start_span)[span_39](end_span)
+# Ficheiro principal main.py que controla a execução da aplicação em consola através de menus
 from gestor import Gestor
 
 class Main:
