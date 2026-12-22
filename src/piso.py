@@ -1,5 +1,3 @@
-# Classe que representa um piso e a sua área bruta (Anexo A e B4)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)
-
 class Piso:
     def __init__(self, piso, localizacao, area_bruta_m2):
         self._piso = piso

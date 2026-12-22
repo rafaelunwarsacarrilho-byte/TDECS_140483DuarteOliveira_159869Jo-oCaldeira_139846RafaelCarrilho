@@ -1,6 +1,4 @@
-# Classe que representa um elemento estrutural e os cálculos do Anexo B5[span_9](start_span)[span_9](end_span)[span_10](start_span)[span_10](end_span)[span_11](start_span)[span_11](end_span)
-
-DENSIDADE_ACO = 7850  # kg/m3 conforme Anexo B5[span_12](start_span)[span_12](end_span)[span_13](start_span)[span_13](end_span)
+DENSIDADE_ACO = 7850  # kg/m3 conforme Anexo B5
 
 class Elemento:
     def __init__(

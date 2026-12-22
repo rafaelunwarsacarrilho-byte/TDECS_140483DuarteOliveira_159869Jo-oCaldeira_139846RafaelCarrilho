@@ -1,5 +1,3 @@
-# Classe que representa um cenário de substituição de material (Anexo A e B6)[span_15](start_span)[span_15](end_span)[span_16](start_span)[span_16](end_span)[span_17](start_span)[span_17](end_span)
-
 class Cenario:
     def __init__(self, codigo, nome, material_original, material_novo, armadura_nova_pct_vol):
         self._codigo = codigo

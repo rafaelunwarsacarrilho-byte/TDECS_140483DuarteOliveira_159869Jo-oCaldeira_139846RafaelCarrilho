@@ -1,5 +1,3 @@
-# Classe que representa um material do catálogo (Anexo A e B3)[span_1](start_span)[span_1](end_span)[span_2](start_span)[span_2](end_span)[span_3](start_span)[span_3](end_span)
-
 class Material:
     def __init__(self, material, fator_kgCO2e, unidade):
         self._material = material
