@@ -1,4 +1,3 @@
-# Classe Gestor: coordena dados, consultas, cálculos e cenários (Anexo A)[span_25](start_span)[span_25](end_span)[span_26](start_span)[span_26](end_span)[span_27](start_span)[span_27](end_span)
 from gestorDados import GestorDados, validar_cenario_dados
 from cenario import Cenario
 

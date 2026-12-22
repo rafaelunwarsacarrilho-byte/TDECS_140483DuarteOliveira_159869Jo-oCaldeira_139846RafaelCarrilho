@@ -1,4 +1,3 @@
-# Leitura e escrita dos ficheiros CSV em UTF-8 (Anexo A, B e RF1/RF5/RNF)[span_19](start_span)[span_19](end_span)[span_20](start_span)[span_20](end_span)[span_21](start_span)[span_21](end_span)[span_22](start_span)[span_22](end_span)[span_23](start_span)[span_23](end_span)
 import csv
 from elemento import Elemento
 from material import Material
